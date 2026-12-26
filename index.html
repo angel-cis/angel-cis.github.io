@@ -385,7 +385,7 @@
       });
     }
 
-    // Reuse the existing photo when installed alongside these files on GitHub Pages.
+    // Use the profile photo from the assets folder when it is available.
     // Keep the illustrations in place when the optional JPEG is unavailable.
     const photo = new Image();
     photo.alt = '';
@@ -395,7 +395,7 @@
         slot.classList.add('has-photo');
       });
     };
-    photo.src = './Profile%20Photo.jpg';
+    photo.src = './assets/Profile%20Photo.jpg';
   </script>
 </body>
 </html>
